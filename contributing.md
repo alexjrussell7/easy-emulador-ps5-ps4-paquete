@@ -159,6 +159,6 @@ cinco minutos.
 
 ---
 
-*Emulador de PS5 y PS4 · Actualizado 2027-01-01 · Compartido bajo licencia MIT*
+*Emulador de PS5 y PS4 · Actualizado 2027-01-02 · Compartido bajo licencia MIT*
 
-<!-- rev 2027-01-01 -->
+<!-- rev 2027-01-02 -->
